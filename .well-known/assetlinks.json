@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.onloopday",
+      "sha256_cert_fingerprints": [
+        "0F:62:2A:71:AB:AD:5B:A9:89:83:32:4D:C4:DA:E3:41:F9:32:EC:25:73:C6:4D:F0:65:8F:32:E7:51:5C:14:6B",
+        "0C:B7:F3:11:0C:10:D3:66:B5:B8:D2:37:91:55:3B:D5:19:3C:C2:34:85:F9:AB:90:FA:BB:76:76:0C:19:36:1A"
+      ]
+    }
+  }
+]

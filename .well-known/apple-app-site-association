@@ -1,0 +1,23 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "3U68V84464.com.onloopday",
+        "paths": [
+          "/*"
+        ]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "3U68V84464.com.onloopday"
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "3U68V84464.com.onloopday"
+    ]
+  }
+}
